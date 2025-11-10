@@ -14,3 +14,8 @@ Petunjuk:
 5. Panggil fungsi getAddressFromLatLng( currentPosition!) di dalam getLocation
 dan startTracking (di dalam .listen()) setelah setState untuk currentPosition.
 6. Tampilkan currentAddress di UI Anda, di bawah Lat/Lng.
+
+## Hasil
+Berhasil menampilkan Latitude & Longitude sesuai lokasi pengguna.
+![hasil praktikum geolocation](https://github.com/user-attachments/assets/48f00b5f-8656-4399-a002-6fb85b08ea26)
+
